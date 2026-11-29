@@ -7,11 +7,11 @@ I am a BCA Data Science student interested in Data Analytics, Machine Learning, 
 
 ## Technical Skills
 
-- **Programming:** Python, C, Java
-- **Data Analysis:** Pandas, NumPy, SQL
-- **Visualization:** Matplotlib, Seaborn, Tableau, Power BI
-- **Machine Learning:** Scikit-learn
-- **Tools:** VS Code, Jupyter Notebook, Git, GitHub
+- Programming: Python, C, Java
+- Data Analysis: Pandas, NumPy, SQL
+- Visualization: Matplotlib, Seaborn, Tableau, Power BI
+- Machine Learning: Scikit-learn
+- Tools: VS Code, Jupyter Notebook, Git, GitHub
 
 ## Projects
 
