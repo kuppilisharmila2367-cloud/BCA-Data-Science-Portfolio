@@ -27,3 +27,7 @@ Thumbs.db
 
 # Large raw datasets
 data/raw/
+**/data/raw/
+
+# Student Marks Analyzer data
+Student_Mark_Analyzer/students.csv
