@@ -38,9 +38,7 @@ The application tracks performance in the following subjects:
 
 ```text
 Student_Mark_Analyzer/
-│
 ├── app.py
-├── main.py
 ├── requirements.txt
 └── README.md
 ```
